@@ -12,3 +12,6 @@ We focus on:
 👉 Visit the website: https://thegagstore.com
 
 Looking for gifts that get laughs? You’re in the right place.
+ 📄 Public gift guide: [Funny & Gag Gift Ideas]( https://www.notion.so/Funny-Gag-Gift-Ideas-for-Christmas-and-Special-Occasions-USA-2cd64a4a50ac8086be6ad6f9f25a0b71?source=copy_link
+ )
+
